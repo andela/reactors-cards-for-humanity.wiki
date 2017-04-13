@@ -3,9 +3,7 @@
 [story-type #[pivotal-tracker-id]] Description of task that has been implemented.
 
 story-type - Indicates the context of the branch. 
-
-_**Should be one of:**_
-
+_Should be one of:_
 * Feature
 * Bug
 * Chore
