@@ -1,6 +1,6 @@
 **The commits should be made with the format:**
 
-[story-type #[pivotal-tracker-id]] Description of task that has been implemented.
+```[story-type #[pivotal-tracker-id]] Description of task that has been implemented```
 
 story-type - Indicates the context of the branch. 
 _Should be one of:_
