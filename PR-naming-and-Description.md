@@ -1,12 +1,12 @@
-**The below format should be reflected in your PR name:**
+**The below format should be reflected in your Pull Request name:**
 
-_ #<story-id> story description_
+```#<story-id> story description```
 
 Example:
 
 **_```#869522144 Build HQ for meetings```_**
 
-#PR Description Template
+**PR Description Template**
 
 Answer below questions when performing a pull request.
 
