@@ -4,7 +4,7 @@ _ #<story-id> story description_
 
 Example:
 
-**_#869522144 Build HQ for meetings_**
+**_```#869522144 Build HQ for meetings```_**
 
 #PR Description Template
 
