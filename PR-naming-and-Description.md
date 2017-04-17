@@ -9,7 +9,7 @@ Example:
 **PR Description Template**
 
 Answer below questions when performing a pull request.
-
+```
 *   _What does this PR do?_
 *   _Description of Task to be completed?_
 *   _How should this be manually tested?_
@@ -17,3 +17,4 @@ Answer below questions when performing a pull request.
 *   _What are the relevant pivotal tracker stories?_
 *   _Screenshots (if appropriate)_
 *   _Questions:_
+```
